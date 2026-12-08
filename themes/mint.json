@@ -1,0 +1,18 @@
+{
+ "name": "Mint",
+ "about": "green, forest ink, teal accent",
+ "roles": {
+  "canvas": "#b9dcc8",
+  "card": "#d5ede0",
+  "ink": "#10352a",
+  "muted": "#4b6b5f",
+  "rule": "#9cc6b0",
+  "accent": "#13806b",
+  "accent2": "#e07a5f",
+  "accent3": "#3d5a80",
+  "accent4": "#c9a227",
+  "low": "#e07a5f",
+  "mid": "#d5ede0",
+  "high": "#13806b"
+ }
+}

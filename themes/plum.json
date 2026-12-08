@@ -1,0 +1,18 @@
+{
+ "name": "Plum",
+ "about": "dark plum, pink-white ink, gold accent",
+ "roles": {
+  "canvas": "#2a1430",
+  "card": "#3a1f42",
+  "ink": "#f8ecf7",
+  "muted": "#c7a8c6",
+  "rule": "#5a3a63",
+  "accent": "#f2c14e",
+  "accent2": "#ef6f8f",
+  "accent3": "#7fd1b9",
+  "accent4": "#9fa8ff",
+  "low": "#ef6f8f",
+  "mid": "#5a3a63",
+  "high": "#f2c14e"
+ }
+}
